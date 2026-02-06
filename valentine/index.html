@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Kanmani ❤️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<audio autoplay loop>
+    <source src="{{ url_for('static', filename='music.mp3') }}" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>Kanmani</h1>
+
+    <p>
+        You walked into my life and quietly became everything.
+        My peace. My happiness. My favorite feeling.
+    </p>
+
+    <p class="tamil">
+        நீ என் வாழ்க்கையின் அழகான அத்தியாயம் 💕
+    </p>
+
+    <p class="question">
+        Will you be my Valentine?
+    </p>
+
+    <button onclick="yesClicked()">Yes 💖</button>
+</div>
+
+<script>
+function yesClicked() {
+    document.body.innerHTML = `
+        <div class="final">
+            <h1>Happy Valentine’s Day, Kanmani ❤️</h1>
+            <p>I love you more than words.</p>
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
+
